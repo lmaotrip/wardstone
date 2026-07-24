@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#10221e"/>
+  <!-- shield of stacked stones -->
+  <path d="M32 10 L50 17 V33 C50 45 42 51 32 55 C22 51 14 45 14 33 V17 Z" fill="none" stroke="#7fd8be" stroke-width="4" stroke-linejoin="round"/>
+  <!-- mortar lines: three courses of stone -->
+  <path d="M15.5 27 H48.5" stroke="#7fd8be" stroke-width="3"/>
+  <path d="M18 39 H46" stroke="#7fd8be" stroke-width="3"/>
+  <path d="M32 15 V27 M23 27 V39 M41 27 V39 M32 39 V51" stroke="#7fd8be" stroke-width="3"/>
+</svg>
